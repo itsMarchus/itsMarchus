@@ -17,9 +17,10 @@ BSIT student based in Bohol, Philippines, and passionate about building software
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
+<!--
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=itsMarchus&limit=5&theme=nord&combine_all_yearly_contributions=true)
 
 ---
 [![](https://komarev.com/ghpvc/?username=itsMarchus&icon=1&color=1)](https://visitcount.itsvg.in)
+-->
